@@ -1,7 +1,7 @@
 # 🎲 Juego de los dados de la suerte
 
 Juego web de dados desarrollado con **HTML, CSS y JavaScript** (sin frameworks).
-Proyecto del Ciclo de Grado Superior de **Desarrollo de Aplicaciones Web (DAW)**.
+Proyecto certificado de profesionalidad IFCD0210.
 
 ## 🎮 Cómo jugar
 1. Rellena el formulario de registro (valida el DNI y que seas mayor de edad).
