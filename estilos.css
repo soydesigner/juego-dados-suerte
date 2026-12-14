@@ -1,0 +1,230 @@
+/* *{
+
+margin: 0;
+padding: 0;
+
+
+} */
+
+#exito {
+  display: none;
+}
+#nom {
+  display: none;
+}
+
+.contenedor {
+  display: grid;
+  margin: auto;
+  width: 1400px;
+  height: 1000px;
+  grid-template-columns: repeat(5, 280px);
+  grid-template-rows: repeat(5, 200px);
+  gap: 10px;
+}
+
+/* .contenedor div {
+  border: 1px solid black;
+} */
+
+.cabecera {
+  grid-column: 1/6;
+  grid-row: 1;
+  background-color: cadetblue;
+  text-align: center;
+
+  /* height: 150px; */
+}
+
+#dados{
+
+grid-column: 2/4;
+grid-row: 1;
+
+
+}
+
+.cuerpo {
+  grid-column: 2/5;
+  grid-row: 2/4;
+}
+
+.cuerpoUno {
+  grid-column: 2/5;
+  grid-row: 2/4;
+}
+
+.cuerpoDos {
+    animation: intermitir 1s ease-in-out infinite alternate;
+  grid-column: 2/5;
+  grid-row: 4/5;
+  font-weight: bold;
+
+  font-size: 100px;
+  color: red;
+}
+
+@keyframes intermitir {
+    0% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0.5;
+    }
+  }
+
+  .cambiar{font-weight: bold;
+
+    font-size: 40px;
+    color: red;}
+
+
+form {
+  padding-left: 20%;
+  padding-top: 20px;
+  padding-bottom: 40px;
+  /* box-shadow: 20px 20px 10px black; */
+}
+
+.negro {
+  background-color: black;
+}
+
+#divUno {
+  float: left;
+  padding-left: 10px;
+  border: 0;
+  font-size: 24px;
+}
+
+#nom {
+  background-color: yellow;
+  padding: 10px;
+}
+
+.dados {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#app {
+  display: none;
+  /* max-width: 400px; */
+  width: auto;
+  background-color: #fff;
+  padding: 20px;
+  /* margin-left: 40%; */
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  background-color:  #e9e9ed;
+  ;
+}
+
+.buttonDados {
+  background-color: #4caf50;
+  color: #fff;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.buttonDados:hover {
+  background-color: #45a049;
+}
+
+#resultado {
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.display {
+  font-weight: bold;
+  font-size: 20px;
+  color: red;
+  text-align:left;
+  grid-column: 1;
+  grid-row: 2/5;
+  background-color: #e9e9ed;
+  padding-left: 20px;
+border: 1px solid black;
+padding: 10px;
+}
+
+.footer{
+    
+    padding: 10px;
+    padding-left: 30px;
+    background-color: rgb(207, 198, 198);
+    grid-column: 1/6;
+    grid-row: 5;
+    border: 1px solid black;
+    height: 100px;
+}
+
+#displayDadoUno{
+ padding-left: auto;
+  grid-column: 2/3;
+  grid-row: 3/4;
+}
+
+#displayDadoUno{
+ padding-left: 25%;
+  grid-column: 4/5;
+  grid-row: 3/4;
+}
+
+img{
+
+width: 200px;
+
+}
+
+#abandonarJuego{
+
+grid-column: 5/6;
+grid-row: 3/4;
+
+animation: intermitir 1s ease-in-out infinite alternate;
+  
+  font-weight: bold;
+
+  font-size: 40px;
+  color: red;
+}
+
+#listaEstadisticas
+{
+
+display: none;
+
+}
+
+#finAlerta
+{
+
+display: none;
+grid-column: 2/5;
+grid-row: 3/5;
+background-color: coral;
+opacity: .95;
+text-align: left;
+padding-left: 30%;
+/* padding-top: 10px; */
+border: 5px solid red;
+border-radius: 30px;
+font-size: 20px;
+color: white;
+
+}
+
+#finAlerta h2 {color: black;}
+
+#finAlerta button {width: 100px; font-size: 20px;}

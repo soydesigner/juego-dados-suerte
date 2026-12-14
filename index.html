@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <script src="codigo.js"></script>
+    <title>Document</title>
+</head>
+<body >
+
+<div class="contenedor">
+
+<div class="display">
+  <p>*Estadisticas*</p>
+   <p id="contador"  class="disp"></p>
+    <p id="sal"  class="disp"></p>
+    <p id="nic"  class="disp"></p>
+    
+    
+    <p id="edad"  class="disp"></p>
+    <p id="resultado"  class="disp"></p>
+    <p id="saldo"  class="disp"></p>
+    <p id="sexo" class="disp"></p>
+    <p id="dni" class="disp"></p>
+    <!-- <p id="apuesta"  class="disp"></p> fechaActual-->
+    <!-- <p id="fec"  class="disp"></p> -->
+    <ul id="listaHoras"></ul>
+
+</div>
+<div class="cabecera">
+<h1>Juego de los dados de la suerte</h1>
+
+
+<p id="exito" style="background-color: red; padding: 10px ; border: 1px solid black; font-size: 24px;" >¡Datos enviados con éxito!</p>
+<p id="nom" class="display"></p>
+
+<!-- <div id="divUno"><p id="sal"  class="display"></p></div>
+ <div id="divUno" ><p id="nom" class="display"></p></div>
+ <div id="divUno" ></div> -->
+
+</div>
+<button class="cuerpoDos" id="btn" onclick="validarFormulario()">Regístrate</button>
+<button onclick="cambiarFondo()" class="cambiar">Cambiar <br> fondo</button>
+
+<div id="finAlerta">
+  <h2>Has terminado el juego..!</h2>
+  <ul id="listaEstadisticas"></ul>
+  <button onclick="index()">Salir del Juego</button>
+</div>
+<div class="cuerpo">
+
+   <div id="app">
+
+    <h1>Juego de Dados</h1>
+    <p>Realiza una apuesta y lanza los dados.</p>
+    
+    <label for="apuesta">Apuesta:</label>
+    <input type="number" id="apuesta" min="1" step="1">
+
+    <button onclick="lanzarDados()">Lanzar Dados</button>
+
+    <p id="resultado"></p>
+
+
+   </div>
+
+
+<div id="form"   >
+   
+ 
+
+    <form id="formulario" onclick="enviarFormulario()">
+        <!-- Campo Nombre -->
+        <h1>Juego de Dados</h1>
+        <p style="color: red;">Rellena el formulario y regístrate.</p>
+     <p> <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required></p>  
+
+        <!-- Campo Apellidos -->
+       <p> <label for="apellidos">Apellidos:</label>
+        <input type="text" id="apellidos" name="apellidos" required></p>
+        <!-- Campo Nickname -->
+     <p>  <label for="nickname">Nickname:</label>
+        <input type="text" id="nickname" name="nickname" required></p> 
+
+        <!-- Campo Fecha de Nacimiento -->
+      <p> <label for="fechaNacimiento">Fecha de Nacimiento:</label>
+        <input type="date" id="fechaNacimiento" name="fechaNacimiento" required></p> 
+
+         <!-- Radio para Género -->
+         
+          <p> <label>Género:</label>
+            <label for="hombre">Hombre</label>
+            <input type="radio" id="hombre" name="genero" value="hombre" required>
+
+            <label for="mujer">Mujer</label>
+            <input type="radio" id="mujer" name="genero" value="mujer" required>
+        </p> 
+
+        <!-- Campo DNI -->
+     <p>   <label for="dni">DNI:</label>
+        <input type="text" id="dni" name="dni" pattern="[0-9]{8}[A-Za-z]" title="Formato: 12345678A" required>
+    </p>
+      
+       <p>  <label for="dinero"></label>
+         <label for="saldo">Elige el saldo:</label>
+        <select id="sald" name="saldo" form="saldoForm">
+          <option value= 20 >20 Euros</option>
+          <option value= 30 >30 Euros</option>
+          <option value= 40 >40 Euros</option>
+          <option value= 50 >50 Euros</option>
+          <option value= 60 >60 Euros</option>
+          <option value= 70 >70 Euros</option>
+          <option value= 80  >80 Euros</option>
+          <option value= 90 >90 Euros</option>
+          <option value= 100  >100 Euros</option>
+        </select></p>
+        </form>
+    </div>
+
+    <div >
+
+
+    <div></div>
+     
+     <img id="displayDadoUno">
+    
+     <img id="displayDadoDos">
+
+    </div>
+</div>
+<div></div>
+<button id="abandonarJuego" onclick="abandonarJuego()">Abandonar Juego</button>
+<div></div>
+
+<div class="footer" >
+   
+ 
+ <p><span style="color:red">Autor:</span>Jose Estévez</p>
+ <p><span style="color:red">Version:</span>1.0</p>
+ <p><span style="color:red">Licencia:</span>Personal</p>
+
+
+</div>
+<div>
+    
+   
+</div>
+
+
+<div id="dados">
+
+  <img src="imagenes/dados.gif" alt="">
+
+
+</div>
+<div></div>
+<!-- <div>11</div>
+<div>12</div>
+<div>13</div>
+<div>14</div>
+<div>15</div>
+<div>16</div> -->
+
+
+
+
+
+    
+</body>
+</html>
